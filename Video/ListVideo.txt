@@ -1,0 +1,11 @@
+1. Jalan Pelan
+2. Jalan Biasa
+3. Jalan Cepat
+4. Jalan Pelan -> Cepat
+5. Gelap Terang terhalang dinding
+6. Berpapasan dua orang diagonal
+7. Diagonal satu orang
+8. Melingkar terhalang tiang
+9. Stop and go
+10. Diagonal sendiri tangga (tambahan)
+11. Dua orang menyalip
